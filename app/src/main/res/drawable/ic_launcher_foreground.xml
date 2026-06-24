@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 1. Stylized Golden Sun of Tashkent Province -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 54,48 m -16,0 a 16,16 0 1,1 32,0 a 16,16 0 1,1 -32,0" />
+        
+    <!-- 2. Geometric Steel Crystal (Syrdarya's Core) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 42,48 L 50,42 L 54,26 L 58,42 L 66,48 L 58,54 L 54,70 L 50,54 Z" />
+        
+    <!-- 3. Syrdarya Blue Water Waves Curve -->
+    <path
+        android:fillColor="#5CC2F2"
+        android:pathData="M 26,66 C 35,60 43,72 54,66 C 65,60 73,72 82,66 L 82,78 C 73,84 65,72 54,78 C 43,72 35,84 26,78 Z" />
+        
+</vector>

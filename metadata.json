@@ -1,0 +1,6 @@
+{
+  "name": "Bekabad Portal",
+  "description": "Единый городской сервис для жителей и гостей города Бекабад. Новости, справочник, мастера, объявления, доставка, чат и обратная связь.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
